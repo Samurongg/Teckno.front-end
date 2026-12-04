@@ -71,7 +71,7 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
           </Link>
         ))}
         <div className="mt-3 rounded-lg border border-sidebar-border bg-sidebar-accent/40 p-3">
-          <p className="text-xs font-medium">Modelo v2.4.1</p>
+          <p className="text-xs font-medium">Modelo v3.0.2</p>
           <p className="text-xs text-muted-foreground">ROC-AUC 0.947 · activo</p>
         </div>
       </div>
